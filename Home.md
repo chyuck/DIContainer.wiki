@@ -1,3 +1,7 @@
+## DIContainer Wiki
+ DIContainer is dependency injection or inversion of control container for .NET
+
+
 ### Build Status
 Main branch: [![Build status](https://ci.appveyor.com/api/projects/status/g19v8su54b9frk38/branch/master?svg=true)](https://ci.appveyor.com/project/chyuck/dicontainer/branch/master)
 
